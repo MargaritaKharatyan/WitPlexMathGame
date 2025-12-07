@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">WitPlex Math Game</string>
+    <string name="tf_answer">Answer</string>
+    <string name="btn_check">CHECK</string>
+</resources>
